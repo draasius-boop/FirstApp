@@ -1,0 +1,41 @@
+/* Nokia 3310 LCD aesthetic — flat, pixelated, no modern effects */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #c4cfa1;
+  font-family: "Courier New", Courier, monospace;
+}
+
+#game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+#score {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #0f380f;
+  text-transform: uppercase;
+}
+
+#game-board {
+  display: block;
+  border: 4px solid #000;
+  background-color: #9bbc0f;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
